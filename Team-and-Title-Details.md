@@ -1,1 +1,1 @@
-Welcome to the Battle-ships wiki!
+Leader: The Vinh Ly - 100976525
