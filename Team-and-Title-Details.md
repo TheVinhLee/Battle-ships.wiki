@@ -1,1 +1,0 @@
-Leader: The Vinh Ly - 100976525
